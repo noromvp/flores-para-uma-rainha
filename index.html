@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e6e7"><meta name="description" content="Uma pequena surpresa feita especialmente para Anna.">
+  <title>5 meses de nós ♡</title><link rel="preload" href="assets/backgrounds/2.jpg" as="image"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="song" src="assets/music/Angel.m4a" loop preload="auto"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Tocar música" title="Música">♫ <span id="musicLabel">música</span></button>
+  <div class="petal-layer" id="petals" aria-hidden="true"></div>
+  <main>
+    <section class="page active hero" id="home">
+      <div class="hero-art"><div class="moon">☾</div><span class="tiny-star s1">✦</span><span class="tiny-star s2">✧</span><span class="tiny-star s3">✦</span>
+        <div class="bloom-wrap"><div class="bloom-core">♡</div><img src="assets/flowers/flor2.png" alt="" class="bloom bloom-a"><img src="assets/flowers/flor1.png" alt="" class="bloom bloom-b"><img src="assets/flowers/flor3.png" alt="" class="bloom bloom-c"></div>
+      </div>
+      <p class="eyebrow">um cantinho só nosso</p><h1>5 meses <em>de nós</em></h1><p class="subtitle">Uma pequena surpresa feita especialmente para você...</p>
+      <button class="primary" id="openGift">♡ abrir meu presente ♡</button><p class="hint">feito com carinho, para minha Sanny</p>
+    </section>
+
+    <section class="page letter-page" id="letter">
+      <div class="paper"><p class="eyebrow">para a minha rainha</p><h2>Minha Anna,</h2>
+        <p>Às vezes eu paro pra pensar que já são cinco meses. Cinco meses de conversas, risadas, saudade, brincadeiras que só a gente entende e de um carinho que foi encontrando espaço em cada pedacinho dos meus dias.</p>
+        <p>Eu gosto de você nos detalhes: no seu jeitinho, nas nossas conversas bobas, quando você me faz rir sem nem tentar e até nas nossas implicâncias. Você deixou meus dias mais bonitos só por fazer parte deles.</p>
+        <p>Não quero que a gente seja perfeito. Quero que a gente continue sendo nós: aprendendo, cuidando um do outro, tendo paciência e escolhendo ficar. Mesmo de longe, você é uma presença muito especial na minha vida.</p>
+        <p>Obrigado por esses cinco meses, Sanny. Se eu pudesse guardar uma coisa desse tempo, seria a sensação boa de saber que tenho você pra chamar de minha pessoa favorita.</p>
+        <p class="sign">Com todo meu carinho,<br><span>seu Bayshore ♡</span></p>
+      </div><button class="text-button next" data-next="garden">visitar nosso jardim <span>→</span></button>
+    </section>
+
+    <section class="page garden-page" id="garden">
+      <p class="eyebrow">um lugar onde florescem nossas lembranças</p><h2>Nosso pequeno jardim</h2><p class="subtitle">Toque em cada flor e descubra um pedacinho do que sinto.</p>
+      <div class="garden-bed" id="gardenBed">
+        <button class="flower-spot f1" data-flower="0" aria-label="Primeira flor"><img src="assets/flowers/flor1.png" alt=""><span>01</span></button>
+        <button class="flower-spot f2" data-flower="1" aria-label="Segunda flor"><img src="assets/flowers/flor2.png" alt=""><span>02</span></button>
+        <button class="flower-spot f3" data-flower="2" aria-label="Terceira flor"><img src="assets/flowers/flor3.png" alt=""><span>03</span></button>
+        <button class="flower-spot f4" data-flower="3" aria-label="Quarta flor"><img src="assets/flowers/flor1.png" alt=""><span>04</span></button>
+        <button class="flower-spot f5" data-flower="4" aria-label="Quinta flor"><img src="assets/flowers/flor2.png" alt=""><span>05</span></button>
+        <img class="bee bee1" src="assets/decorations/deco3.png" alt="abelhinha" data-bee="0" role="button" tabindex="0"><img class="bee bee2" src="assets/decorations/deco3.png" alt="abelhinha" data-bee="1" role="button" tabindex="0"><img class="bee bee3" src="assets/decorations/deco3.png" alt="abelhinha" data-bee="2" role="button" tabindex="0">
+      </div>
+      <p class="garden-hint">As abelhinhas também guardam segredinhos. ♡</p>
+      <button class="text-button next" data-next="secret">tem mais uma coisinha →</button>
+    </section>
+
+    <section class="page secret-page" id="secret">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir cartinha secreta"><div class="seal">♡</div><div class="env-flap"></div><p>um segredo<br>para você</p></div>
+      <p class="eyebrow">psiu... essa parte é só nossa</p><h2>Uma cartinha secreta</h2><p class="subtitle">Tem coisas que só fazem sentido quando é a gente falando.</p>
+      <div class="secret-note" id="secretNote"><p>Minha Sanny, você sabe que eu adoro quando a gente começa com uma brincadeira e termina os dois rindo feito bobos. Você tem um talento enorme pra me deixar todo sem jeito — e eu nem faço questão de disfarçar.</p><p>Entre os apelidos absurdos, as provocações e esse nosso jeito particular de demonstrar carinho, fica uma certeza: eu amo ter essa intimidade leve e divertida com você. Minha rainha, você é perigosamente boa em ganhar minha atenção. ♡</p></div>
+      <button class="primary" id="openSecret">abrir cartinha ♡</button><button class="text-button next" data-next="final">guardar esse segredo →</button>
+    </section>
+
+    <section class="page final-page" id="final">
+      <img class="final-flower" src="assets/flowers/flor2.png" alt="flor rosa"><p class="eyebrow">meu último segredo</p><h2>Eu escolheria você<br><em>de novo e de novo.</em></h2>
+      <div class="final-card"><p>Anna, feliz cinco meses pra nós. Que ainda venham muitos jardins, cartas, risadas, planos e dias em que a gente possa transformar a saudade em abraço.</p><p>Eu gosto do que estamos construindo e quero continuar cuidando disso com você. Obrigado por ser você e por dividir um pedacinho da sua vida comigo.</p><p class="final-sign">Eu te amo, minha rainha. ♡</p></div>
+      <p class="forever">E + A · sempre no nosso tempo</p><button class="text-button" id="restart">voltar ao começo ↺</button>
+    </section>
+  </main>
+  <div class="modal" id="memoryModal" aria-hidden="true"><div class="modal-card"><button class="close" id="closeModal" aria-label="Fechar">×</button><span class="modal-flower">✿</span><p class="eyebrow" id="memoryTitle">uma lembrança</p><p id="memoryText"></p></div></div>
+  <script src="script.js"></script>
+</body></html>
